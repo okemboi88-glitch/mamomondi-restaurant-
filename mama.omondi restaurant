@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mama Omondi Restaurant</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    /* NAVBAR */
+    nav {
+      background: #8B0000;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav h1 { color: white; font-size: 22px; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { color: white; text-decoration: none; font-size: 16px; }
+
+    /* HERO */
+    .hero {
+      background: #8B0000;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h2 { font-size: 42px; margin-bottom: 15px; }
+    .hero p { font-size: 18px; margin-bottom: 30px; }
+    .hero button {
+      background: white;
+      color: #8B0000;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* MENU */
+    .menu { padding: 60px 30px; text-align: center; background: #fff8f0; }
+    .menu h2 { font-size: 32px; margin-bottom: 40px; color: #8B0000; }
+    .menu-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .menu-card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      width: 200px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .menu-card h3 { color: #8B0000; margin-bottom: 8px; }
+    .menu-card p { color: #666; font-size: 14px; margin-bottom: 10px; }
+    .menu-card span { font-weight: bold; color: #333; }
+
+    /* CONTACT */
+    .contact {
+      background: #8B0000;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .contact h2 { font-size: 32px; margin-bottom: 20px; }
+    .contact p { font-size: 18px; margin: 8px 0; }
+
+    /* FOOTER */
+    footer {
+      background: #600000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>🍽️ Mama Omondi</h1>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h2>Authentic Kenyan Cuisine 🇰🇪</h2>
+    <p>Fresh food, warm atmosphere, unforgettable taste</p>
+    <button>View Our Menu</button>
+  </div>
+
+  <!-- MENU -->
+  <div class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Ugali & Nyama</h3>
+        <p>Served with fresh sukuma wiki</p>
+        <span>Ksh 250</span>
+      </div>
+      <div class="menu-card">
+        <h3>Pilau</h3>
+        <p>Spiced rice with beef</p>
+        <span>Ksh 300</span>
+      </div>
+      <div class="menu-card">
+        <h3>Chapati & Beans</h3>
+        <p>Soft chapati with stew</p>
+        <span>Ksh 150</span>
+      </div>
+      <div class="menu-card">
+        <h3>Mutura</h3>
+        <p>Traditional Kenyan sausage</p>
+        <span>Ksh 100</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact" id="contact">
+    <h2>Find Us</h2>
+    <p>📍 Tom Mboya Street, Nairobi</p>
+    <p>📞 0700 000 000</p>
+    <p>⏰ Open Daily: 7AM - 10PM</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Mama Omondi Restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
